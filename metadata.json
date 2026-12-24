@@ -1,0 +1,6 @@
+{
+  "name": "AutoService — Автосервис басқару жүйесі",
+  "description": "Автосервис тапсырыстарын басқару, клиенттерді тіркеу, онлайн жазылу, бокс кестесі және қойма есебі жүйесі.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
